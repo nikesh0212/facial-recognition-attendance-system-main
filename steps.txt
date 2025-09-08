@@ -1,0 +1,8 @@
+step 1 in terminal
+
+.\sklearn-env\Scripts\Activate.ps1
+
+
+then start running codes
+create folder photos and data
+connect to sql
